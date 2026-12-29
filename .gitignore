@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+*.pyc
+/build/
+/actual.json

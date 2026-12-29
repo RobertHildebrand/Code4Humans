@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code4Humans"
+  short_description: "Explain research code and verify what changed"
+  default_prompt: "Use $code4humans to trace one example from the mathematics through the implementation, improve its readability, and check its outputs."
